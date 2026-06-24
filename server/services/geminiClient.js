@@ -9,7 +9,7 @@ const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
  * @returns {Promise<string>}
  */
 async function generateContent(prompt, options = {}) {
-  const modelName = options.model || "gemini-1.5-flash";
+  const modelName = options.model || "gemini-2.5-flash";
 
   const model = genAI.getGenerativeModel({ model: modelName });
 
