@@ -7,7 +7,7 @@ const { screenplayPrompt } = require("../utils/promptTemplates");
  */
 async function runScreenplayAgent(input) {
   const prompt = screenplayPrompt(input);
-  const screenplay = await generateContent(prompt, { model: "gemini-1.5-pro" });
+  const screenplay = await generateContent(prompt, { model: "gemini-2.5-flash" });
   return screenplay.trim();
 }
 
